@@ -26,12 +26,8 @@ public final class Config {
             return;
         }
 
-        animationEnabled = configuration.getBoolean(
-            ANIMATION_ENABLED,
-            Configuration.CATEGORY_GENERAL,
-            true,
-            ANIMATION_ENABLED_COMMENT
-        );
+        animationEnabled = configuration
+            .getBoolean(ANIMATION_ENABLED, Configuration.CATEGORY_GENERAL, true, ANIMATION_ENABLED_COMMENT);
 
         if (configuration.hasChanged()) {
             configuration.save();

@@ -15,8 +15,7 @@ import cpw.mods.fml.common.event.FMLServerStartingEvent;
     version = Tags.VERSION,
     name = "GTNH Dynamic Texture Disabler",
     acceptedMinecraftVersions = "[1.7.10]",
-    guiFactory = "com.gtnh.dynamictexturendisabler.ClientConfigGuiFactory"
-)
+    guiFactory = "com.gtnh.dynamictexturendisabler.ClientConfigGuiFactory")
 public class MyMod {
 
     public static final String MODID = "gtnhdynamictexturendisabler";
@@ -24,8 +23,7 @@ public class MyMod {
 
     @SidedProxy(
         clientSide = "com.gtnh.dynamictexturendisabler.ClientProxy",
-        serverSide = "com.gtnh.dynamictexturendisabler.CommonProxy"
-    )
+        serverSide = "com.gtnh.dynamictexturendisabler.CommonProxy")
     public static CommonProxy proxy;
 
     @Mod.EventHandler

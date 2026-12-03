@@ -1,17 +1,20 @@
 package com.gtnh.dynamictexturendisabler;
 
+import net.minecraft.client.Minecraft;
+
 import cpw.mods.fml.client.event.ConfigChangedEvent;
 import cpw.mods.fml.common.FMLCommonHandler;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
-import net.minecraft.client.Minecraft;
 
 public class ClientProxy extends CommonProxy {
 
     @Override
     public void preInit(FMLPreInitializationEvent event) {
         super.preInit(event);
-        FMLCommonHandler.instance().bus().register(this);
+        FMLCommonHandler.instance()
+            .bus()
+            .register(this);
     }
 
     @SubscribeEvent
@@ -24,7 +27,8 @@ public class ClientProxy extends CommonProxy {
         Config.synchronizeConfiguration();
 
         if (previousValue != Config.animationEnabled) {
-            Minecraft.getMinecraft().refreshResources();
+            Minecraft.getMinecraft()
+                .refreshResources();
         }
     }
 }
