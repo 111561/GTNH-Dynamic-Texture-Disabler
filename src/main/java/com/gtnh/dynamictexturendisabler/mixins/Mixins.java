@@ -7,9 +7,8 @@ import com.gtnewhorizon.gtnhmixins.builders.MixinBuilder;
 
 public enum Mixins implements IMixins {
 
-    DISABLE_TEXTURE_ANIMATIONS(
-        new MixinBuilder().setPhase(Phase.EARLY)
-            .addClientMixins("MixinTextureMap", "MixinTextureManager"));
+    DISABLE_TEXTURE_ANIMATIONS(new MixinBuilder().setPhase(Phase.EARLY)
+        .addClientMixins("MixinTextureMap", "MixinTextureManager"));
 
     private final MixinBuilder builder;
 
