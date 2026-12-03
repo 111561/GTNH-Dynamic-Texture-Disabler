@@ -14,9 +14,7 @@ public abstract class MixinTextureManager {
 
     @Redirect(
         method = "tick()V",
-        at = @At(
-            value = "INVOKE",
-            target = "Lnet/minecraft/client/renderer/texture/ITickable;tick()V"),
+        at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/texture/ITickable;tick()V"),
         require = 1)
     private void gtnhdtd$updateTickableTextureIfEnabled(ITickable tickable) {
         if (Config.animationEnabled) {
