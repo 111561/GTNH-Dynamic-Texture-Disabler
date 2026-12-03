@@ -1,15 +1,14 @@
 package com.gtnh.dynamictexturendisabler.mixins;
 
+import javax.annotation.Nonnull;
+
 import com.gtnewhorizon.gtnhmixins.builders.IMixins;
 import com.gtnewhorizon.gtnhmixins.builders.MixinBuilder;
 
-import javax.annotation.Nonnull;
-
 public enum Mixins implements IMixins {
 
-    DISABLE_TEXTURE_ANIMATIONS(new MixinBuilder()
-        .setPhase(Phase.EARLY)
-        .addClientMixins("MixinTextureMap"));
+    DISABLE_TEXTURE_ANIMATIONS(new MixinBuilder().setPhase(Phase.EARLY)
+        .addClientMixins("MixinTextureMap", "MixinTextureManager"));
 
     private final MixinBuilder builder;
 
