@@ -6,10 +6,9 @@ import net.minecraft.client.renderer.texture.TextureManager;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
+import com.gtnh.dynamictexturendisabler.Config;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-
-import com.gtnh.dynamictexturendisabler.Config;
 
 @Mixin(value = TextureManager.class, priority = 1000)
 public abstract class MixinTextureManager {
